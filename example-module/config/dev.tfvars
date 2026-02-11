@@ -18,4 +18,4 @@ tags = {
   deployed_by = "terraform"
   environment = "dev"
   owner       = "Fred Bloggs"
-}
+} 
